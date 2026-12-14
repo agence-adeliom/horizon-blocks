@@ -135,7 +135,7 @@ msgid ""
 msgstr ""
 "Ogni link deve puntare a un'ancora della pagina, nella forma <code>#mia-"
 "ancora</code>. L'identificatore si imposta sul blocco di destinazione, in "
-"«Avanzate › Ancoraggio HTML» della sua barra laterale. Trascinare le righe "
+"«Avanzate › Ancora HTML» della sua barra laterale. Trascinare le righe "
 "per definirne l'ordine."
 
 #: src/Blocks/Action/NavbarBlock.php:61

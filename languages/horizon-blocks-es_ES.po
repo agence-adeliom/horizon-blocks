@@ -1066,7 +1066,7 @@ msgstr "Todos los resultados"
 
 #: resources/views/blocks/action/navbar.blade.php:16
 msgid "Sommaire de la page"
-msgstr "Sumario de la página"
+msgstr "Índice de la página"
 
 #: resources/views/blocks/content/argument.blade.php:39
 msgid "Lecture"
@@ -1145,7 +1145,7 @@ msgstr "Cerrar el carrusel"
 
 #: resources/views/blocks/content/post-summary.blade.php:23
 msgid "Sommaire"
-msgstr "Sumario"
+msgstr "Índice"
 
 #: resources/views/blocks/content/step.blade.php:34
 msgid "Étape précédente"
