@@ -1,0 +1,87 @@
+name: Tests
+
+# Contrôles rapides, sans WordPress (environ 30 secondes), sur le modèle d'horizon-tools.
+
+on:
+  push:
+    branches: [sage/11]
+  pull_request:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  php:
+    name: PHP 8.4
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # Le paquet exige PHP 8.4 (contrainte php du composer.json).
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+          tools: none
+
+      - name: Syntaxe
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            php -l "$file" > /dev/null || status=1
+          done < <(find src tests -name '*.php' -print0)
+          exit $status
+
+      # Tests autonomes : chaque fichier tests/*Test.php se lance seul et sort en erreur au premier échec.
+      - name: Tests unitaires
+        run: |
+          status=0
+          for test in tests/*Test.php; do
+            echo "::group::$test"
+            php "$test" || status=1
+            echo "::endgroup::"
+          done
+          exit $status
+
+  qualite:
+    name: Qualité
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+          tools: composer:v2, wp-cli
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Composer
+        run: composer validate --no-check-publish
+
+      # 91 des 109 fichiers PHP et Blade ne suivent pas encore Prettier : seuls les fichiers modifiés par la PR
+      # sont contrôlés. Le motif *.php couvre aussi les vues *.blade.php (prettier-plugin-blade, .prettierrc.json).
+      - name: Prettier (fichiers PHP et Blade modifiés)
+        if: github.event_name == 'pull_request'
+        run: |
+          npm ci --no-audit --no-fund
+          mapfile -t files < <(git diff --name-only --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" -- '*.php')
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "Aucun fichier PHP ou Blade modifié."
+          else
+            npx prettier --check "${files[@]}"
+          fi
+
+      - name: Catalogues de traduction
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gettext
+          tests/i18n-check.sh
