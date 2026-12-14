@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-02T14:24:39+00:00\n"
+"POT-Creation-Date: 2026-12-14T17:35:53+01:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -80,7 +80,7 @@ msgstr "Tipo de fondo"
 msgid "Couleur"
 msgstr "Color"
 
-#: src/Blocks/Action/FormBlock.php:64 src/Blocks/Content/CardsBlock.php:48
+#: src/Blocks/Action/FormBlock.php:64 src/Blocks/Content/CardsBlock.php:49
 #: src/Blocks/Content/CatchphraseBlock.php:52
 msgid "Image"
 msgstr "Imagen"
@@ -97,6 +97,210 @@ msgstr "Validación de formulario"
 #: src/Blocks/Action/FormConfirmationBlock.php:28
 msgid "S'affiche après la soumission d'un formulaire pour confirmer l'envoi."
 msgstr "Se muestra tras el envío de un formulario para confirmar la entrega."
+
+#: src/Blocks/Action/NavbarBlock.php:33
+msgid "Barre de navigation interne (ancres)"
+msgstr "Barra de navegación interna (anclas)"
+
+#: src/Blocks/Action/NavbarBlock.php:38
+msgid ""
+"Barre de liens collante, affichée en desktop uniquement, qui suit le "
+"défilement et renvoie vers les sections de la page. Le lien correspondant à "
+"la section à l'écran est mis en avant automatiquement. Un bouton d'appel à "
+"l'action ferme la barre à droite. Si le projet a un header collant, lui "
+"donner sa hauteur via la variable CSS --navbar-anchors-offset (voir styles/"
+"blocks/navbar.css)."
+msgstr ""
+"Barra de enlaces fija, visible solo en escritorio, que acompaña el "
+"desplazamiento y lleva a las secciones de la página. El enlace de la sección "
+"visible en pantalla se resalta automáticamente. Un botón de llamada a la "
+"acción cierra la barra a la derecha. Si el proyecto tiene una cabecera fija, "
+"indique su altura en la variable CSS --navbar-anchors-offset (ver styles/"
+"blocks/navbar.css)."
+
+#: src/Blocks/Action/NavbarBlock.php:50
+msgid "Liste d'ancres"
+msgstr "Lista de anclas"
+
+#: src/Blocks/Action/NavbarBlock.php:51
+msgid "Ancre"
+msgstr "Ancla"
+
+#: src/Blocks/Action/NavbarBlock.php:53
+msgid ""
+"Chaque lien doit pointer vers une ancre de la page, sous la forme <code>#mon-"
+"ancre</code>. L'identifiant se déclare sur le bloc de destination, dans "
+"« Avancé › Ancre HTML » de sa barre latérale. Glisser-déposer les lignes "
+"pour définir leur ordre."
+msgstr ""
+"Cada enlace debe apuntar a un ancla de la página, con el formato <code>#mi-"
+"ancla</code>. El identificador se define en el bloque de destino, en "
+"«Avanzado › Ancla HTML» de su barra lateral. Arrastre y suelte las filas "
+"para definir su orden."
+
+#: src/Blocks/Action/NavbarBlock.php:61
+msgid "Ajouter une ancre"
+msgstr "Añadir un ancla"
+
+#: src/Blocks/Action/NavbarBlock.php:62
+msgid "Bouton"
+msgstr "Botón"
+
+#: src/Blocks/Blog/LatestPostBlock.php:33
+msgid "Remontée d’articles"
+msgstr "Listado de artículos"
+
+#: src/Blocks/Blog/LatestPostBlock.php:38
+msgid ""
+"Remonte les derniers articles du blog, en mode automatique, par catégorie ou "
+"en sélection manuelle."
+msgstr ""
+"Muestra los últimos artículos del blog, de forma automática, por categoría o "
+"por selección manual."
+
+#: src/Blocks/Blog/LatestPostBlock.php:97
+msgid "Type de remontée"
+msgstr "Tipo de selección"
+
+#: src/Blocks/Blog/LatestPostBlock.php:99
+msgid "Automatique"
+msgstr "Automática"
+
+#: src/Blocks/Blog/LatestPostBlock.php:100
+msgid "Catégorisation"
+msgstr "Categorización"
+
+#: src/Blocks/Blog/LatestPostBlock.php:101
+msgid "Manuelle"
+msgstr "Manual"
+
+#: src/Blocks/Blog/LatestPostBlock.php:107
+msgid "Automatique :"
+msgstr "Automática:"
+
+#: src/Blocks/Blog/LatestPostBlock.php:108
+#, php-format
+msgid "récupère les %d derniers articles publiés."
+msgstr "obtiene los %d últimos artículos publicados."
+
+#: src/Blocks/Blog/LatestPostBlock.php:109
+msgid "Catégorisation :"
+msgstr "Categorización:"
+
+#: src/Blocks/Blog/LatestPostBlock.php:110
+msgid "ne remonte que les derniers articles des catégories choisies."
+msgstr "solo muestra los últimos artículos de las categorías elegidas."
+
+#: src/Blocks/Blog/LatestPostBlock.php:111
+msgid "Manuelle :"
+msgstr "Manual:"
+
+#: src/Blocks/Blog/LatestPostBlock.php:112
+msgid ""
+"affiche les articles choisis en premier, puis complète avec les derniers "
+"publiés."
+msgstr ""
+"muestra primero los artículos elegidos y luego completa con los últimos "
+"publicados."
+
+#: src/Blocks/Blog/LatestPostBlock.php:117
+#: src/Blocks/Listing/ListingBlock.php:251
+#: src/Blocks/Listing/ListingBlock.php:334
+msgid "Taxonomie"
+msgstr "Taxonomía"
+
+#: src/Blocks/Blog/LatestPostBlock.php:122
+msgid "Articles"
+msgstr "Artículos"
+
+#: src/Blocks/Blog/LatestPostBlock.php:127
+msgid ""
+"Les articles sélectionnés sont affichés en premier.<br>Selon la mise en page "
+"retenue, les derniers d’entre eux peuvent ne pas être affichés."
+msgstr ""
+"Los artículos seleccionados se muestran primero.<br>Según el diseño elegido, "
+"es posible que los últimos no se muestren."
+
+#: src/Blocks/Blog/LatestPostBlock.php:137
+msgid "Mise en page"
+msgstr "Diseño"
+
+#: src/Blocks/Blog/LatestPostBlock.php:139
+msgid "Trois articles"
+msgstr "Tres artículos"
+
+#: src/Blocks/Blog/LatestPostBlock.php:140
+msgid "Quatre articles"
+msgstr "Cuatro artículos"
+
+#: src/Blocks/Blog/LatestPostBlock.php:144
+msgid ""
+"Trois articles : une rangée de cartes verticales.<br>Quatre articles : le "
+"premier article en grand format, les trois suivants en cartes horizontales."
+msgstr ""
+"Tres artículos: una fila de tarjetas verticales.<br>Cuatro artículos: el "
+"primer artículo en formato grande y los tres siguientes en tarjetas "
+"horizontales."
+
+#: src/Blocks/Blog/LatestPostBlock.php:248
+msgid "Voir tous les articles"
+msgstr "Ver todos los artículos"
+
+#: src/Blocks/Content/AccordionBlock.php:29
+msgid "Accordéon"
+msgstr "Acordeón"
+
+#: src/Blocks/Content/AccordionBlock.php:34
+msgid ""
+"Présente une liste d'éléments repliables, chacun dépliant son contenu au "
+"clic."
+msgstr ""
+"Presenta una lista de elementos plegables que despliegan su contenido al "
+"hacer clic."
+
+#: src/Blocks/Content/AccordionBlock.php:46
+msgid "Petite image"
+msgstr "Imagen pequeña"
+
+#: src/Blocks/Content/AccordionBlock.php:52
+#: src/Blocks/Content/PricesBlock.php:85
+#: src/Blocks/Reassurance/KeyFigureBlock.php:46
+#: src/Blocks/Reassurance/ReinsuranceBlock.php:40
+msgid "Éléments"
+msgstr "Elementos"
+
+#: src/Blocks/Content/AccordionBlock.php:54
+#: src/Blocks/Content/PostSummaryBlock.php:43
+#: src/Blocks/Content/PricesBlock.php:62 src/Blocks/Content/PricesBlock.php:84
+#: src/Blocks/Content/PricesBlock.php:88
+#: src/Blocks/Reassurance/KeyFigureBlock.php:55
+#: src/Blocks/Reassurance/ReinsuranceBlock.php:49
+msgid "Titre"
+msgstr "Título"
+
+#: src/Blocks/Content/AccordionBlock.php:56
+msgid "Maximum 150 caractères"
+msgstr "Máximo 150 caracteres"
+
+#: src/Blocks/Content/AccordionBlock.php:58
+msgid "Contenu"
+msgstr "Contenido"
+
+#: src/Blocks/Content/AccordionBlock.php:64
+msgid "Ajouter un élément"
+msgstr "Añadir un elemento"
+
+#: src/Blocks/Content/AccordionBlock.php:65
+msgid "Activer le balisage schema.org (FAQ)"
+msgstr "Activar el marcado schema.org (FAQ)"
+
+#: src/Blocks/Content/AccordionBlock.php:66
+msgid ""
+"À n'activer que s'il s'agit d'une véritable FAQ. Sur un accordéon générique, "
+"ce balisage peut nuire au référencement."
+msgstr ""
+"Actívelo solo si se trata de una verdadera sección de preguntas frecuentes. "
+"En un acordeón genérico, este marcado puede perjudicar al posicionamiento."
 
 #: src/Blocks/Content/ArgumentBlock.php:33
 msgid "Arguments"
@@ -131,21 +335,21 @@ msgstr "Máximo 220 caracteres"
 msgid "Image de l'argument"
 msgstr "Imagen del argumento"
 
-#: src/Blocks/Content/ArgumentBlock.php:54
+#: src/Blocks/Content/ArgumentBlock.php:55
 msgid "Ajouter un argument"
 msgstr "Añadir un argumento"
 
-#: src/Blocks/Content/CardsBlock.php:26
+#: src/Blocks/Content/CardsBlock.php:27
 msgid "Remontée de cartes"
 msgstr "Carrusel de tarjetas"
 
-#: src/Blocks/Content/CardsBlock.php:31
+#: src/Blocks/Content/CardsBlock.php:32
 msgid ""
 "Affiche deux cartes cliquables, menant chacune vers une page spécifique."
 msgstr ""
 "Muestra dos tarjetas clicables, cada una dirigida a una página específica."
 
-#: src/Blocks/Content/CardsBlock.php:43
+#: src/Blocks/Content/CardsBlock.php:44
 msgid "Cartouches"
 msgstr "Tarjetas"
 
@@ -186,48 +390,29 @@ msgstr "Título del documento"
 msgid "Document"
 msgstr "Documento"
 
-#: src/Blocks/Content/FaqBlock.php:27
-msgid "FAQ"
-msgstr "FAQ"
-
-#: src/Blocks/Content/FaqBlock.php:32
-msgid ""
-"Présente des questions souvent posées par les utilisateurices, ainsi que des "
-"réponses rapides."
-msgstr ""
-"Presenta las preguntas frecuentes de los usuarios, junto con respuestas "
-"rápidas."
-
-#: src/Blocks/Content/FaqBlock.php:41
-msgid "Petite image"
-msgstr "Imagen pequeña"
-
-#: src/Blocks/Content/FaqBlock.php:46
-msgid "Liste de questions"
-msgstr "Lista de preguntas"
-
-#: src/Blocks/Content/GalleryBlock.php:35
+#: src/Blocks/Content/GalleryBlock.php:36
+#: resources/views/blocks/content/gallery.blade.php:8
 msgid "Galerie"
 msgstr "Galería"
 
-#: src/Blocks/Content/GalleryBlock.php:40
+#: src/Blocks/Content/GalleryBlock.php:41
 msgid "Présente des photos ou visuels organisés sous forme de galerie."
 msgstr "Presenta fotos o imágenes organizadas en forma de galería."
 
-#: src/Blocks/Content/GalleryBlock.php:53
+#: src/Blocks/Content/GalleryBlock.php:54
 #: src/Blocks/Content/HighlightBlock.php:44 src/Blocks/Hero/HeroBlock.php:45
 msgid "Image principale"
 msgstr "Imagen principal"
 
-#: src/Blocks/Content/GalleryBlock.php:57
+#: src/Blocks/Content/GalleryBlock.php:59
 msgid "Affichage"
 msgstr "Visualización"
 
-#: src/Blocks/Content/GalleryBlock.php:60
+#: src/Blocks/Content/GalleryBlock.php:62
 msgid "Mosaïque"
 msgstr "Mosaico"
 
-#: src/Blocks/Content/GalleryBlock.php:61
+#: src/Blocks/Content/GalleryBlock.php:63
 msgid "Slider horizontal"
 msgstr "Control deslizante horizontal"
 
@@ -243,11 +428,12 @@ msgstr ""
 "Destaca un contenido específico como una oferta, un producto o una "
 "información, para atraer la atención y guiar hacia el botón CTA."
 
-#: src/Blocks/Content/PhotoCarouselBlock.php:31
+#: src/Blocks/Content/PhotoCarouselBlock.php:32
+#: resources/views/blocks/content/photo-carousel.blade.php:9
 msgid "Carrousel photo"
 msgstr "Carrusel de fotos"
 
-#: src/Blocks/Content/PhotoCarouselBlock.php:36
+#: src/Blocks/Content/PhotoCarouselBlock.php:37
 msgid ""
 "Présente une série de photos dans un carrousel plein cadre, avec légende et "
 "navigation."
@@ -255,7 +441,7 @@ msgstr ""
 "Presenta una serie de fotos en un carrusel de pantalla completa, con leyenda "
 "y navegación."
 
-#: src/Blocks/Content/PhotoCarouselBlock.php:49
+#: src/Blocks/Content/PhotoCarouselBlock.php:50
 msgid "Photos"
 msgstr "Fotos"
 
@@ -272,14 +458,6 @@ msgstr ""
 #: src/Blocks/Content/PostSummaryBlock.php:41
 msgid "Est-ce la borne supérieure ?"
 msgstr "¿Es el límite superior?"
-
-#: src/Blocks/Content/PostSummaryBlock.php:43
-#: src/Blocks/Content/PricesBlock.php:62 src/Blocks/Content/PricesBlock.php:84
-#: src/Blocks/Content/PricesBlock.php:88
-#: src/Blocks/Reassurance/KeyFigureBlock.php:55
-#: src/Blocks/Reassurance/ReinsuranceBlock.php:49
-msgid "Titre"
-msgstr "Título"
 
 #: src/Blocks/Content/PricesBlock.php:29 src/Blocks/Content/PricesBlock.php:56
 msgid "Tarifs"
@@ -330,12 +508,6 @@ msgstr "Características"
 #: src/Blocks/Content/PricesBlock.php:81
 msgid "Ajouter un groupe"
 msgstr "Añadir un grupo"
-
-#: src/Blocks/Content/PricesBlock.php:85
-#: src/Blocks/Reassurance/KeyFigureBlock.php:46
-#: src/Blocks/Reassurance/ReinsuranceBlock.php:40
-msgid "Éléments"
-msgstr "Elementos"
 
 #: src/Blocks/Content/PricesBlock.php:86
 msgid "Ajouter une caractéristique"
@@ -427,11 +599,11 @@ msgstr "Título encima del formulario"
 msgid "Description du formulaire"
 msgstr "Descripción del formulario"
 
-#: src/Blocks/Hero/HeroPostBlock.php:21
+#: src/Blocks/Hero/HeroPostBlock.php:20
 msgid "Haut de page - Article"
 msgstr "Cabecera - Artículo"
 
-#: src/Blocks/Hero/HeroPostBlock.php:26
+#: src/Blocks/Hero/HeroPostBlock.php:25
 msgid ""
 "Affiche les informations principales d'un article : titre, extrait, "
 "catégories, date de publication, temps de lecture et image à la une."
@@ -565,13 +737,9 @@ msgstr "Selección única"
 msgid "Méta"
 msgstr "Meta"
 
-#: src/Blocks/Listing/ListingBlock.php:251
-#: src/Blocks/Listing/ListingBlock.php:334
-msgid "Taxonomie"
-msgstr "Taxonomía"
-
 #: src/Blocks/Listing/ListingBlock.php:256
 #: src/Blocks/Listing/ListingBlock.php:268
+#: resources/views/livewire/listing/search-engine-results.blade.php:40
 msgid "Recherche"
 msgstr "Búsqueda"
 
@@ -793,6 +961,7 @@ msgstr "Dato"
 
 #: src/Blocks/Reassurance/KeyFigureBlock.php:57
 #: src/Blocks/Reassurance/ReinsuranceBlock.php:52
+#, php-format
 msgid "Maximum %s caractères"
 msgstr "Máximo %s caracteres"
 
@@ -826,11 +995,12 @@ msgstr "Logo"
 msgid "Lien sur le logo"
 msgstr "Enlace en el logo"
 
-#: src/Blocks/Reassurance/QuoteBlock.php:20
+#: src/Blocks/Reassurance/QuoteBlock.php:21
+#: src/Blocks/Reassurance/QuoteBlock.php:32
 msgid "Citation"
 msgstr "Cita"
 
-#: src/Blocks/Reassurance/QuoteBlock.php:25
+#: src/Blocks/Reassurance/QuoteBlock.php:26
 msgid "Mise en avant d'une citation, un témoignage ou un extrait de texte."
 msgstr "Destacado de una cita, un testimonio o un extracto de texto."
 
@@ -874,14 +1044,190 @@ msgstr "Últimos 12 meses"
 msgid "L'an dernier"
 msgstr "El año pasado"
 
-#: src/Livewire/Listing/Listing.php:87
+#: src/Livewire/Listing/Listing.php:90
 msgid "Plus récent"
 msgstr "Más reciente"
 
-#: src/Livewire/Listing/Listing.php:88
+#: src/Livewire/Listing/Listing.php:91
 msgid "Plus ancien"
 msgstr "Más antiguo"
+
+#: src/Livewire/Listing/Listing.php:355
+msgid "Oui"
+msgstr "Sí"
+
+#: src/Livewire/Listing/Listing.php:355
+msgid "Non"
+msgstr "No"
 
 #: src/Livewire/Listing/SearchEngineResults.php:196
 msgid "Tous les résultats"
 msgstr "Todos los resultados"
+
+#: resources/views/blocks/action/navbar.blade.php:16
+msgid "Sommaire de la page"
+msgstr "Sumario de la página"
+
+#: resources/views/blocks/content/argument.blade.php:39
+msgid "Lecture"
+msgstr "Reproducir"
+
+#: resources/views/blocks/content/argument.blade.php:39
+msgid "Pause"
+msgstr "Pausa"
+
+#: resources/views/blocks/content/argument.blade.php:74
+msgid "Argument précédent"
+msgstr "Argumento anterior"
+
+#: resources/views/blocks/content/argument.blade.php:84
+msgid "Argument suivant"
+msgstr "Argumento siguiente"
+
+#: resources/views/blocks/content/argument.blade.php:98
+#, php-format
+msgid "Argument %d sur %d : %s"
+msgstr "Argumento %d de %d: %s"
+
+#: resources/views/blocks/content/gallery.blade.php:11
+#, php-format
+msgid "Agrandir l'image %d sur %d"
+msgstr "Ampliar la imagen %d de %d"
+
+#: resources/views/blocks/content/gallery.blade.php:41
+msgid "Images précédentes"
+msgstr "Imágenes anteriores"
+
+#: resources/views/blocks/content/gallery.blade.php:46
+msgid "Images suivantes"
+msgstr "Imágenes siguientes"
+
+#: resources/views/blocks/content/gallery.blade.php:124
+msgid "Fermer la galerie"
+msgstr "Cerrar la galería"
+
+#: resources/views/blocks/content/gallery.blade.php:133
+#, php-format
+msgid "Image %d sur %d"
+msgstr "Imagen %d de %d"
+
+#: resources/views/blocks/content/gallery.blade.php:144
+msgid "Image précédente"
+msgstr "Imagen anterior"
+
+#: resources/views/blocks/content/gallery.blade.php:149
+msgid "Image suivante"
+msgstr "Imagen siguiente"
+
+#: resources/views/blocks/content/photo-carousel.blade.php:11
+#, php-format
+msgid "Photo %d sur %d"
+msgstr "Foto %d de %d"
+
+#: resources/views/blocks/content/photo-carousel.blade.php:47
+#: resources/views/blocks/content/photo-carousel.blade.php:110
+msgid "Photo précédente"
+msgstr "Foto anterior"
+
+#: resources/views/blocks/content/photo-carousel.blade.php:52
+#: resources/views/blocks/content/photo-carousel.blade.php:115
+msgid "Photo suivante"
+msgstr "Foto siguiente"
+
+#: resources/views/blocks/content/photo-carousel.blade.php:67
+#, php-format
+msgid "Agrandir la photo %d sur %d"
+msgstr "Ampliar la foto %d de %d"
+
+#: resources/views/blocks/content/photo-carousel.blade.php:90
+msgid "Fermer le carrousel"
+msgstr "Cerrar el carrusel"
+
+#: resources/views/blocks/content/post-summary.blade.php:23
+msgid "Sommaire"
+msgstr "Sumario"
+
+#: resources/views/blocks/content/step.blade.php:34
+msgid "Étape précédente"
+msgstr "Paso anterior"
+
+#: resources/views/blocks/content/step.blade.php:38
+msgid "Étape suivante"
+msgstr "Paso siguiente"
+
+#: resources/views/blocks/hero/hero-post.blade.php:25
+msgid "Temps de lecture :"
+msgstr "Tiempo de lectura:"
+
+#: resources/views/blocks/hero/hero-post.blade.php:40
+msgid "Publié le"
+msgstr "Publicado el"
+
+#: resources/views/blocks/hero/hero-post.blade.php:53
+msgid "Partagez"
+msgstr "Compartir"
+
+#: resources/views/blocks/reassurance/customer-review.blade.php:56
+msgid "Avis précédent"
+msgstr "Reseña anterior"
+
+#: resources/views/blocks/reassurance/customer-review.blade.php:60
+msgid "Avis suivant"
+msgstr "Reseña siguiente"
+
+#: resources/views/blocks/reassurance/logos.blade.php:33
+msgid "Logos précédents"
+msgstr "Logotipos anteriores"
+
+#: resources/views/blocks/reassurance/logos.blade.php:38
+msgid "Logos suivants"
+msgstr "Logotipos siguientes"
+
+#: resources/views/components/cards/card-document.blade.php:22
+#, php-format
+msgid "Télécharger %s (%s, %s)"
+msgstr "Descargar %s (%s, %s)"
+
+#: resources/views/components/cards/card-post.blade.php:51
+msgid "Lire l’article"
+msgstr "Leer el artículo"
+
+#: resources/views/components/content/text-media.blade.php:32
+msgid "Français"
+msgstr "Francés"
+
+#: resources/views/components/content/text-media.blade.php:33
+msgid "Lire la vidéo"
+msgstr "Reproducir el vídeo"
+
+#: resources/views/components/content/text-media.blade.php:46
+msgid "Lire la transcription de la vidéo"
+msgstr "Leer la transcripción del vídeo"
+
+#: resources/views/components/search-engine/merged-results.blade.php:10
+#: resources/views/components/search-engine/separated-results.blade.php:10
+msgid "Type de contenu"
+msgstr "Tipo de contenido"
+
+#: resources/views/components/search-engine/merged-results.blade.php:43
+msgid "Résultats de la recherche"
+msgstr "Resultados de la búsqueda"
+
+#: resources/views/livewire/listing/search-engine-results.blade.php:42
+msgid "Rechercher sur le site"
+msgstr "Buscar en el sitio"
+
+#: resources/views/livewire/listing/search-engine-results.blade.php:44
+msgid "Saisissez votre recherche..."
+msgstr "Introduzca su búsqueda..."
+
+#: resources/views/livewire/listing/search-engine-results.blade.php:49
+#: resources/views/livewire/listing/search-engine-results.blade.php:75
+msgid "Veuillez saisir une requête de recherche."
+msgstr "Introduzca un término de búsqueda."
+
+#: resources/views/livewire/listing/search-engine-results.blade.php:52
+#: resources/views/livewire/listing/search-engine-results.blade.php:78
+#, php-format
+msgid "Aucun résultat trouvé pour « %s »."
+msgstr "No se han encontrado resultados para «%s»."
